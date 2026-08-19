@@ -1,0 +1,25 @@
+Sample problem input deck
+c Cell cards
+1 1 -0.0014 -7
+2 2 -7.86 -8
+3 3 -1.60 1 -2 -3 4 -5 6 7 8
+4 0 -1:2:3:-4:5:-6
+
+c Surface cards
+1 pz -5 $ bounding plane (-z)
+2 pz 5 $ bounding plane (+z)
+3 py 5 $ bounding plane (+y)
+4 py -5 $ bounding plane (-y)
+5 px 5 $ bounding plane (+x)
+6 px -5 $ bounding plane (-x)
+7 s 0 -4 -2.5 0.5 $ oxygen sphere
+8 s 0 4 4.5 0.5 $ iron sphere
+
+m1 8016 1 $ oxygen 16
+m2 26000 1 $ natural iron
+m3 6000 1 $ carbon
+sdef pos=0 -4 -2.5
+f2:n 8 $ flux across surface 8
+f4:n 2 $ track length in cell 2
+e0 1 12i 14
+imp:n 1 1 1 0
